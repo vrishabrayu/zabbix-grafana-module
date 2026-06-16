@@ -18,7 +18,7 @@ if (!$d) {
 	return;
 }
 
-$iframe_url = rtrim($d['grafana_url'], '/') . '/d/' . $d['dashboard_uid'] . '?kiosk=tv&refresh=30s';
+$iframe_url = rtrim($d['grafana_url'], '/') . '/d/' . $d['dashboard_uid'] . '?orgId=1&kiosk&refresh=30s';
 
 // Nav bar
 $nav_items = [
